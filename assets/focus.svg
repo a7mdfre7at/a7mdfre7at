@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img" aria-label="Current focus. Exploring: Model Context Protocol (MCP), Microservices patterns, Distributed caching. Building: NightShift background jobs, Docker best practices, Open-source libraries. Learning: AI / ML with .NET, Cloud-native architecture, Event-driven systems.">
+<title>Current focus. Exploring: Model Context Protocol (MCP), Microservices patterns, Distributed caching. Building: NightShift background jobs, Docker best practices, Open-source libraries. Learning: AI / ML with .NET, Cloud-native architecture, Event-driven systems.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<g class="up" style="animation-delay:0s">
+<rect x="0.5" y=".5" width="279" height="195" rx="18" fill="#0D0D1A" stroke="#2A2A45"/>
+<rect x="24" y="0" width="232" height="3" rx="1.5" fill="#22D3EE"/>
+<rect x="22" y="24" width="42" height="42" rx="12" fill="#22D3EE" fill-opacity=".14" stroke="#22D3EE" stroke-opacity=".45"/>
+<text x="43" y="52" text-anchor="middle" font-size="20">🔭</text>
+<text x="78" y="51" font-size="18" font-weight="700">Exploring</text>
+<circle cx="28" cy="98" r="3.5" fill="#22D3EE"/>
+<text x="42" y="102.5" font-size="14" class="soft">Model Context Protocol (MCP)</text><circle cx="28" cy="126" r="3.5" fill="#22D3EE"/>
+<text x="42" y="130.5" font-size="14" class="soft">Microservices patterns</text><circle cx="28" cy="154" r="3.5" fill="#22D3EE"/>
+<text x="42" y="158.5" font-size="14" class="soft">Distributed caching</text>
+</g><g class="up" style="animation-delay:0.12s">
+<rect x="300.5" y=".5" width="279" height="195" rx="18" fill="#0D0D1A" stroke="#2A2A45"/>
+<rect x="324" y="0" width="232" height="3" rx="1.5" fill="#C084FC"/>
+<rect x="322" y="24" width="42" height="42" rx="12" fill="#C084FC" fill-opacity=".14" stroke="#C084FC" stroke-opacity=".45"/>
+<text x="343" y="52" text-anchor="middle" font-size="20">🛠️</text>
+<text x="378" y="51" font-size="18" font-weight="700">Building</text>
+<circle cx="328" cy="98" r="3.5" fill="#C084FC"/>
+<text x="342" y="102.5" font-size="14" class="soft">NightShift background jobs</text><circle cx="328" cy="126" r="3.5" fill="#C084FC"/>
+<text x="342" y="130.5" font-size="14" class="soft">Docker best practices</text><circle cx="328" cy="154" r="3.5" fill="#C084FC"/>
+<text x="342" y="158.5" font-size="14" class="soft">Open-source libraries</text>
+</g><g class="up" style="animation-delay:0.24s">
+<rect x="600.5" y=".5" width="279" height="195" rx="18" fill="#0D0D1A" stroke="#2A2A45"/>
+<rect x="624" y="0" width="232" height="3" rx="1.5" fill="#F472B6"/>
+<rect x="622" y="24" width="42" height="42" rx="12" fill="#F472B6" fill-opacity=".14" stroke="#F472B6" stroke-opacity=".45"/>
+<text x="643" y="52" text-anchor="middle" font-size="20">📚</text>
+<text x="678" y="51" font-size="18" font-weight="700">Learning</text>
+<circle cx="628" cy="98" r="3.5" fill="#F472B6"/>
+<text x="642" y="102.5" font-size="14" class="soft">AI / ML with .NET</text><circle cx="628" cy="126" r="3.5" fill="#F472B6"/>
+<text x="642" y="130.5" font-size="14" class="soft">Cloud-native architecture</text><circle cx="628" cy="154" r="3.5" fill="#F472B6"/>
+<text x="642" y="158.5" font-size="14" class="soft">Event-driven systems</text>
+</g>
+</svg>

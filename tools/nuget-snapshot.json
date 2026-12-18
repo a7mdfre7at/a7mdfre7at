@@ -1,0 +1,265 @@
+{
+  "takenOn": "2026-12-18",
+  "packages": [
+    {
+      "id": "Masterly.AssembliesScanner",
+      "version": "2.0.0",
+      "downloads": 786
+    },
+    {
+      "id": "Masterly.Autofac.DependenciesScanner",
+      "version": "1.0.1",
+      "downloads": 1154
+    },
+    {
+      "id": "Masterly.BusinessRules",
+      "version": "3.0.1",
+      "downloads": 1667
+    },
+    {
+      "id": "Masterly.BusinessRules.DependencyInjection",
+      "version": "3.0.1",
+      "downloads": 256
+    },
+    {
+      "id": "Masterly.BusinessRules.Diagnostics",
+      "version": "3.0.1",
+      "downloads": 261
+    },
+    {
+      "id": "Masterly.BusinessRules.Expressions",
+      "version": "3.0.1",
+      "downloads": 251
+    },
+    {
+      "id": "Masterly.BusinessRules.FeatureManagement",
+      "version": "3.0.1",
+      "downloads": 265
+    },
+    {
+      "id": "Masterly.BusinessRules.Testing",
+      "version": "3.0.1",
+      "downloads": 267
+    },
+    {
+      "id": "Masterly.DependencyInjection.Abstraction",
+      "version": "1.0.1",
+      "downloads": 2010
+    },
+    {
+      "id": "Masterly.Extensions.Core",
+      "version": "2.0.0",
+      "downloads": 928
+    },
+    {
+      "id": "Masterly.FluentRegex",
+      "version": "3.2.0",
+      "downloads": 1924
+    },
+    {
+      "id": "Masterly.FluentRegex.AI",
+      "version": "3.2.0",
+      "downloads": 461
+    },
+    {
+      "id": "Masterly.FluentRegex.AspNetCore",
+      "version": "3.2.0",
+      "downloads": 380
+    },
+    {
+      "id": "Masterly.FluentRegex.EntityFrameworkCore",
+      "version": "3.2.0",
+      "downloads": 356
+    },
+    {
+      "id": "Masterly.FluentRegex.Tool",
+      "version": "3.2.0",
+      "downloads": 408
+    },
+    {
+      "id": "Masterly.FluentRegex.Xunit",
+      "version": "3.2.0",
+      "downloads": 368
+    },
+    {
+      "id": "Masterly.Hash",
+      "version": "2.0.0",
+      "downloads": 888
+    },
+    {
+      "id": "Masterly.Hash.Analyzers",
+      "version": "2.0.0",
+      "downloads": 115
+    },
+    {
+      "id": "Masterly.Hash.AspNetCore",
+      "version": "2.0.0",
+      "downloads": 119
+    },
+    {
+      "id": "Masterly.Hash.BlindIndex",
+      "version": "2.0.0",
+      "downloads": 124
+    },
+    {
+      "id": "Masterly.Hash.DependencyInjection",
+      "version": "2.0.0",
+      "downloads": 144
+    },
+    {
+      "id": "Masterly.Hash.Detection",
+      "version": "2.0.0",
+      "downloads": 118
+    },
+    {
+      "id": "Masterly.Hash.EntityFrameworkCore",
+      "version": "2.0.0",
+      "downloads": 107
+    },
+    {
+      "id": "Masterly.Hash.Integrity",
+      "version": "2.0.0",
+      "downloads": 153
+    },
+    {
+      "id": "Masterly.Hash.Integrity.Blake3",
+      "version": "2.0.0",
+      "downloads": 127
+    },
+    {
+      "id": "Masterly.Hash.Legacy",
+      "version": "2.0.0",
+      "downloads": 158
+    },
+    {
+      "id": "Masterly.Hash.Pepper.AwsKms",
+      "version": "2.0.0",
+      "downloads": 124
+    },
+    {
+      "id": "Masterly.Hash.Pepper.AzureKeyVault",
+      "version": "2.0.0",
+      "downloads": 154
+    },
+    {
+      "id": "Masterly.Hash.Pepper.HashiCorpVault",
+      "version": "2.0.0",
+      "downloads": 128
+    },
+    {
+      "id": "Masterly.Hash.Policy",
+      "version": "2.0.0",
+      "downloads": 169
+    },
+    {
+      "id": "Masterly.Hash.Pwned",
+      "version": "2.0.0",
+      "downloads": 136
+    },
+    {
+      "id": "Masterly.Hash.Testing",
+      "version": "2.0.0",
+      "downloads": 130
+    },
+    {
+      "id": "Masterly.Hash.Tokens",
+      "version": "2.0.0",
+      "downloads": 122
+    },
+    {
+      "id": "Masterly.Hash.Tool",
+      "version": "2.0.0",
+      "downloads": 143
+    },
+    {
+      "id": "Masterly.NightShift",
+      "version": "1.0.1",
+      "downloads": 275
+    },
+    {
+      "id": "Masterly.NightShift.AspNetCore",
+      "version": "1.0.1",
+      "downloads": 280
+    },
+    {
+      "id": "Masterly.NightShift.Core",
+      "version": "1.0.1",
+      "downloads": 524
+    },
+    {
+      "id": "Masterly.NightShift.EntityFrameworkCore",
+      "version": "1.0.1",
+      "downloads": 241
+    },
+    {
+      "id": "Masterly.NightShift.InMemory",
+      "version": "1.0.1",
+      "downloads": 247
+    },
+    {
+      "id": "Masterly.NightShift.MongoDB",
+      "version": "1.0.1",
+      "downloads": 235
+    },
+    {
+      "id": "Masterly.NightShift.NetCore",
+      "version": "1.0.1",
+      "downloads": 334
+    },
+    {
+      "id": "Masterly.NightShift.Redis",
+      "version": "1.0.1",
+      "downloads": 232
+    },
+    {
+      "id": "Masterly.NightShift.SqlServer",
+      "version": "1.0.1",
+      "downloads": 277
+    },
+    {
+      "id": "Masterly.NonEmptyList",
+      "version": "3.0.1",
+      "downloads": 2002
+    },
+    {
+      "id": "Masterly.NonEmptyList.AspNetCore",
+      "version": "3.0.1",
+      "downloads": 253
+    },
+    {
+      "id": "Masterly.NonEmptyList.Configuration",
+      "version": "3.0.1",
+      "downloads": 271
+    },
+    {
+      "id": "Masterly.NonEmptyList.Dapper",
+      "version": "3.0.1",
+      "downloads": 255
+    },
+    {
+      "id": "Masterly.NonEmptyList.EntityFrameworkCore",
+      "version": "3.0.1",
+      "downloads": 488
+    },
+    {
+      "id": "Masterly.NonEmptyList.MessagePack",
+      "version": "3.0.1",
+      "downloads": 231
+    },
+    {
+      "id": "Masterly.NonEmptyList.NewtonsoftJson",
+      "version": "3.0.1",
+      "downloads": 244
+    },
+    {
+      "id": "Masterly.NonEmptyList.Testing",
+      "version": "3.0.1",
+      "downloads": 269
+    },
+    {
+      "id": "Masterly.Specification",
+      "version": "2.0.0",
+      "downloads": 1115
+    }
+  ]
+}

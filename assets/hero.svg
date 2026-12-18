@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-label="Ahmad Al-Freihat — .NET software engineer, solution architect and open-source enthusiast from Jordan. Building scalable enterprise solutions, crafting clean and maintainable code, passionate about distributed systems.">
+<title>Ahmad Al-Freihat — .NET software engineer, solution architect and open-source enthusiast from Jordan. Building scalable enterprise solutions, crafting clean and maintainable code, passionate about distributed systems.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.blob{animation:drift 16s ease-in-out infinite alternate}
+.b1{animation-duration:21s;animation-direction:alternate-reverse}.b2{animation-duration:26s}.b3{animation-duration:19s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translate(-26px,-14px)}to{transform:translate(34px,22px)}}
+.caret{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient><clipPath id="card"><rect width="880" height="330" rx="24"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="62"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#fff" fill-opacity=".07"/></pattern>
+<linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#0D0D1A" stop-opacity=".82"/><stop offset=".7" stop-color="#0D0D1A" stop-opacity=".15"/></linearGradient>
+<linearGradient id="name" gradientUnits="userSpaceOnUse" x1="255" x2="575"><stop offset="0" stop-color="#818CF8"/><stop offset=".5" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+<radialGradient id="core" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".6" stop-color="#7C3AED"/><stop offset="1" stop-color="#4C1D95"/></radialGradient>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g clip-path="url(#card)">
+<rect width="880" height="330" fill="#0D0D1A"/>
+<g filter="url(#blur)"><circle cx="110" cy="30" r="180" fill="#4F46E5" opacity="0.6" class="blob b0"/><circle cx="690" cy="320" r="190" fill="#DB2777" opacity="0.42" class="blob b1"/><circle cx="830" cy="10" r="150" fill="#7C3AED" opacity="0.6" class="blob b2"/><circle cx="400" cy="370" r="150" fill="#0891B2" opacity="0.36" class="blob b3"/></g>
+<rect width="880" height="330" fill="url(#dots)"/>
+<rect width="880" height="330" fill="url(#shade)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="329" rx="24" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<g class="up">
+<rect x="56" y="44" width="150" height="30" rx="15" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".18"/>
+<text x="131" y="64" text-anchor="middle" font-size="13" font-weight="600" class="soft">👋  Hello, I'm</text>
+</g>
+<text x="56" y="138" font-size="58" font-weight="800" letter-spacing="-1.4" class="up" style="animation-delay:.12s"><tspan fill="#fff">Ahmad </tspan><tspan fill="url(#name)">Al-Freihat</tspan></text>
+<text x="58" y="174" font-size="17" font-weight="500" class="soft up" style="animation-delay:.24s">.NET Software Engineer  ·  Solution Architect  ·  Open Source Enthusiast</text>
+<g class="up" style="animation-delay:.36s">
+<text x="58" y="222" class="mono" font-size="17" font-weight="700" fill="#F472B6">&gt;</text>
+<clipPath id="type0"><rect x="80" y="205" width="387.6" height="24"><animate attributeName="width" values="0;10.2;20.4;30.6;40.8;51;61.2;71.4;81.6;91.8;102;112.2;122.4;132.6;142.8;153;163.2;173.4;183.6;193.8;204;214.2;224.4;234.6;244.8;255;265.2;275.4;285.6;295.8;306;316.2;326.4;336.6;346.8;357;367.2;377.4;387.6;377.4;367.2;357;346.8;336.6;326.4;316.2;306;295.8;285.6;275.4;265.2;255;244.8;234.6;224.4;214.2;204;193.8;183.6;173.4;163.2;153;142.8;132.6;122.4;112.2;102;91.8;81.6;71.4;61.2;51;40.8;30.6;20.4;10.2;0" keyTimes="0.0000;0.0028;0.0056;0.0084;0.0112;0.0140;0.0168;0.0196;0.0225;0.0253;0.0281;0.0309;0.0337;0.0365;0.0393;0.0421;0.0449;0.0477;0.0505;0.0533;0.0561;0.0589;0.0618;0.0646;0.0674;0.0702;0.0730;0.0758;0.0786;0.0814;0.0842;0.0870;0.0898;0.0926;0.0954;0.0982;0.1011;0.1039;0.1067;0.2677;0.2688;0.2698;0.2709;0.2719;0.2730;0.2740;0.2751;0.2761;0.2772;0.2782;0.2793;0.2804;0.2814;0.2825;0.2835;0.2846;0.2856;0.2867;0.2877;0.2888;0.2898;0.2909;0.2919;0.2930;0.2940;0.2951;0.2961;0.2972;0.2982;0.2993;0.3004;0.3014;0.3025;0.3035;0.3046;0.3056;0.3067" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.3300" dur="15s" repeatCount="indefinite" calcMode="discrete"/>
+<text x="80" y="222" class="mono" font-size="17" fill="#A5F3FC" textLength="387.6" lengthAdjust="spacing" clip-path="url(#type0)">Building scalable enterprise solutions</text>
+<rect x="470.6" y="207" width="9" height="19" rx="1.5" fill="#F472B6" class="caret"><animate attributeName="x" values="83;93.2;103.4;113.6;123.8;134;144.2;154.4;164.6;174.8;185;195.2;205.4;215.6;225.8;236;246.2;256.4;266.6;276.8;287;297.2;307.4;317.6;327.8;338;348.2;358.4;368.6;378.8;389;399.2;409.4;419.6;429.8;440;450.2;460.4;470.6;460.4;450.2;440;429.8;419.6;409.4;399.2;389;378.8;368.6;358.4;348.2;338;327.8;317.6;307.4;297.2;287;276.8;266.6;256.4;246.2;236;225.8;215.6;205.4;195.2;185;174.8;164.6;154.4;144.2;134;123.8;113.6;103.4;93.2;83" keyTimes="0.0000;0.0028;0.0056;0.0084;0.0112;0.0140;0.0168;0.0196;0.0225;0.0253;0.0281;0.0309;0.0337;0.0365;0.0393;0.0421;0.0449;0.0477;0.0505;0.0533;0.0561;0.0589;0.0618;0.0646;0.0674;0.0702;0.0730;0.0758;0.0786;0.0814;0.0842;0.0870;0.0898;0.0926;0.0954;0.0982;0.1011;0.1039;0.1067;0.2677;0.2688;0.2698;0.2709;0.2719;0.2730;0.2740;0.2751;0.2761;0.2772;0.2782;0.2793;0.2804;0.2814;0.2825;0.2835;0.2846;0.2856;0.2867;0.2877;0.2888;0.2898;0.2909;0.2919;0.2930;0.2940;0.2951;0.2961;0.2972;0.2982;0.2993;0.3004;0.3014;0.3025;0.3035;0.3046;0.3056;0.3067" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</g><clipPath id="type1"><rect x="80" y="205" width="0" height="24"><animate attributeName="width" values="0;0;10.2;20.4;30.6;40.8;51;61.2;71.4;81.6;91.8;102;112.2;122.4;132.6;142.8;153;163.2;173.4;183.6;193.8;204;214.2;224.4;234.6;244.8;255;265.2;275.4;285.6;295.8;306;316.2;326.4;336.6;346.8;336.6;326.4;316.2;306;295.8;285.6;275.4;265.2;255;244.8;234.6;224.4;214.2;204;193.8;183.6;173.4;163.2;153;142.8;132.6;122.4;112.2;102;91.8;81.6;71.4;61.2;51;40.8;30.6;20.4;10.2;0" keyTimes="0.0000;0.3333;0.3365;0.3396;0.3427;0.3459;0.3490;0.3522;0.3553;0.3584;0.3616;0.3647;0.3678;0.3710;0.3741;0.3773;0.3804;0.3835;0.3867;0.3898;0.3929;0.3961;0.3992;0.4024;0.4055;0.4086;0.4118;0.4149;0.4180;0.4212;0.4243;0.4275;0.4306;0.4337;0.4369;0.4400;0.6012;0.6024;0.6035;0.6047;0.6059;0.6071;0.6082;0.6094;0.6106;0.6118;0.6129;0.6141;0.6153;0.6165;0.6176;0.6188;0.6200;0.6212;0.6224;0.6235;0.6247;0.6259;0.6271;0.6282;0.6294;0.6306;0.6318;0.6329;0.6341;0.6353;0.6365;0.6376;0.6388;0.6400" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3300;0.6700" dur="15s" repeatCount="indefinite" calcMode="discrete"/>
+<text x="80" y="222" class="mono" font-size="17" fill="#A5F3FC" textLength="346.8" lengthAdjust="spacing" clip-path="url(#type1)">Crafting clean &amp; maintainable code</text>
+<rect x="429.8" y="207" width="9" height="19" rx="1.5" fill="#F472B6" class="caret"><animate attributeName="x" values="83;83;93.2;103.4;113.6;123.8;134;144.2;154.4;164.6;174.8;185;195.2;205.4;215.6;225.8;236;246.2;256.4;266.6;276.8;287;297.2;307.4;317.6;327.8;338;348.2;358.4;368.6;378.8;389;399.2;409.4;419.6;429.8;419.6;409.4;399.2;389;378.8;368.6;358.4;348.2;338;327.8;317.6;307.4;297.2;287;276.8;266.6;256.4;246.2;236;225.8;215.6;205.4;195.2;185;174.8;164.6;154.4;144.2;134;123.8;113.6;103.4;93.2;83" keyTimes="0.0000;0.3333;0.3365;0.3396;0.3427;0.3459;0.3490;0.3522;0.3553;0.3584;0.3616;0.3647;0.3678;0.3710;0.3741;0.3773;0.3804;0.3835;0.3867;0.3898;0.3929;0.3961;0.3992;0.4024;0.4055;0.4086;0.4118;0.4149;0.4180;0.4212;0.4243;0.4275;0.4306;0.4337;0.4369;0.4400;0.6012;0.6024;0.6035;0.6047;0.6059;0.6071;0.6082;0.6094;0.6106;0.6118;0.6129;0.6141;0.6153;0.6165;0.6176;0.6188;0.6200;0.6212;0.6224;0.6235;0.6247;0.6259;0.6271;0.6282;0.6294;0.6306;0.6318;0.6329;0.6341;0.6353;0.6365;0.6376;0.6388;0.6400" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</g><clipPath id="type2"><rect x="80" y="205" width="0" height="24"><animate attributeName="width" values="0;0;10.2;20.4;30.6;40.8;51;61.2;71.4;81.6;91.8;102;112.2;122.4;132.6;142.8;153;163.2;173.4;183.6;193.8;204;214.2;224.4;234.6;244.8;255;265.2;275.4;285.6;295.8;306;316.2;326.4;336.6;346.8;357;367.2;357;346.8;336.6;326.4;316.2;306;295.8;285.6;275.4;265.2;255;244.8;234.6;224.4;214.2;204;193.8;183.6;173.4;163.2;153;142.8;132.6;122.4;112.2;102;91.8;81.6;71.4;61.2;51;40.8;30.6;20.4;10.2;0" keyTimes="0.0000;0.6667;0.6696;0.6726;0.6756;0.6785;0.6815;0.6844;0.6874;0.6904;0.6933;0.6963;0.6993;0.7022;0.7052;0.7081;0.7111;0.7141;0.7170;0.7200;0.7230;0.7259;0.7289;0.7319;0.7348;0.7378;0.7407;0.7437;0.7467;0.7496;0.7526;0.7556;0.7585;0.7615;0.7644;0.7674;0.7704;0.7733;0.9344;0.9356;0.9367;0.9378;0.9389;0.9400;0.9411;0.9422;0.9433;0.9444;0.9456;0.9467;0.9478;0.9489;0.9500;0.9511;0.9522;0.9533;0.9544;0.9556;0.9567;0.9578;0.9589;0.9600;0.9611;0.9622;0.9633;0.9644;0.9656;0.9667;0.9678;0.9689;0.9700;0.9711;0.9722;0.9733" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6700;1.0000" dur="15s" repeatCount="indefinite" calcMode="discrete"/>
+<text x="80" y="222" class="mono" font-size="17" fill="#A5F3FC" textLength="367.2" lengthAdjust="spacing" clip-path="url(#type2)">Passionate about distributed systems</text>
+<rect x="450.2" y="207" width="9" height="19" rx="1.5" fill="#F472B6" class="caret"><animate attributeName="x" values="83;83;93.2;103.4;113.6;123.8;134;144.2;154.4;164.6;174.8;185;195.2;205.4;215.6;225.8;236;246.2;256.4;266.6;276.8;287;297.2;307.4;317.6;327.8;338;348.2;358.4;368.6;378.8;389;399.2;409.4;419.6;429.8;440;450.2;440;429.8;419.6;409.4;399.2;389;378.8;368.6;358.4;348.2;338;327.8;317.6;307.4;297.2;287;276.8;266.6;256.4;246.2;236;225.8;215.6;205.4;195.2;185;174.8;164.6;154.4;144.2;134;123.8;113.6;103.4;93.2;83" keyTimes="0.0000;0.6667;0.6696;0.6726;0.6756;0.6785;0.6815;0.6844;0.6874;0.6904;0.6933;0.6963;0.6993;0.7022;0.7052;0.7081;0.7111;0.7141;0.7170;0.7200;0.7230;0.7259;0.7289;0.7319;0.7348;0.7378;0.7407;0.7437;0.7467;0.7496;0.7526;0.7556;0.7585;0.7615;0.7644;0.7674;0.7704;0.7733;0.9344;0.9356;0.9367;0.9378;0.9389;0.9400;0.9411;0.9422;0.9433;0.9444;0.9456;0.9467;0.9478;0.9489;0.9500;0.9511;0.9522;0.9533;0.9544;0.9556;0.9567;0.9578;0.9589;0.9600;0.9611;0.9622;0.9633;0.9644;0.9656;0.9667;0.9678;0.9689;0.9700;0.9711;0.9722;0.9733" dur="15s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</g>
+</g>
+<g class="up" style="animation-delay:.48s"><rect x="56" y="256" width="95" height="30" rx="15" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+<text x="103.5" y="276" text-anchor="middle" font-size="13" font-weight="600" class="soft">📍 Jordan</text><rect x="161" y="256" width="132" height="30" rx="15" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+<text x="227" y="276" text-anchor="middle" font-size="13" font-weight="600" class="soft">💜 C# · .NET 10</text><rect x="303" y="256" width="172" height="30" rx="15" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+<text x="389" y="276" text-anchor="middle" font-size="13" font-weight="600" class="soft">📦 52 NuGet packages</text><rect x="485" y="256" width="176" height="30" rx="15" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+<text x="573" y="276" text-anchor="middle" font-size="13" font-weight="600" class="soft">⬇️ 22.7K downloads</text></g>
+<g class="up" style="animation-delay:.3s"><circle cx="752" cy="146" r="52" fill="#C084FC" opacity=".28" filter="url(#glow)"/>
+<g transform="translate(752 146) rotate(-18)">
+<path d="M-72 0a72 32 0 1 0 144 0a72 32 0 1 0 -144 0" fill="none" stroke="#fff" stroke-opacity=".2" stroke-dasharray="2 6" stroke-linecap="round"/><path d="M-100 0a100 46 0 1 0 200 0a100 46 0 1 0 -200 0" fill="none" stroke="#fff" stroke-opacity=".2" stroke-dasharray="2 6" stroke-linecap="round"/><path d="M-126 0a126 60 0 1 0 252 0a126 60 0 1 0 -252 0" fill="none" stroke="#fff" stroke-opacity=".2" stroke-dasharray="2 6" stroke-linecap="round"/>
+</g>
+<circle cx="752" cy="146" r="28" fill="url(#core)" stroke="#fff" stroke-opacity=".35"/>
+<text x="752" y="151.5" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">.NET</text>
+<g transform="translate(752 146) rotate(-18)">
+<g><g transform="rotate(18)">
+<circle r="13.5" fill="#15152A" stroke="#C084FC" stroke-width="1.6"/>
+<text y="3.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C084FC">C#</text>
+</g><animateMotion dur="8s" begin="0s" repeatCount="indefinite" path="M-72 0a72 32 0 1 0 144 0a72 32 0 1 0 -144 0"/></g><g><g transform="rotate(18)">
+<circle r="13.5" fill="#15152A" stroke="#22D3EE" stroke-width="1.6"/>
+<text y="3.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#22D3EE">DDD</text>
+</g><animateMotion dur="13s" begin="0s" repeatCount="indefinite" path="M-100 0a100 46 0 1 0 200 0a100 46 0 1 0 -200 0"/></g><g><g transform="rotate(18)">
+<circle r="13.5" fill="#15152A" stroke="#F472B6" stroke-width="1.6"/>
+<text y="3.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#F472B6">OSS</text>
+</g><animateMotion dur="13s" begin="-6.5s" repeatCount="indefinite" path="M-100 0a100 46 0 1 0 200 0a100 46 0 1 0 -200 0"/></g><g><g transform="rotate(18)">
+<circle r="13.5" fill="#15152A" stroke="#FBBF24" stroke-width="1.6"/>
+<text y="3.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FBBF24">AI</text>
+</g><animateMotion dur="19s" begin="0s" repeatCount="indefinite" path="M-126 0a126 60 0 1 0 252 0a126 60 0 1 0 -252 0"/></g><g><g transform="rotate(18)">
+<circle r="13.5" fill="#15152A" stroke="#34D399" stroke-width="1.6"/>
+<text y="3.4" text-anchor="middle" font-size="9.5" font-weight="700" fill="#34D399">MCP</text>
+</g><animateMotion dur="19s" begin="-9.5s" repeatCount="indefinite" path="M-126 0a126 60 0 1 0 252 0a126 60 0 1 0 -252 0"/></g>
+</g></g>
+</svg>

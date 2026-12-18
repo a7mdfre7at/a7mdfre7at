@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" role="img" aria-label="Tech stack. Primary stack: C#, .NET 10, ASP.NET Core, Roslyn. Data &amp; persistence: PostgreSQL, SQL Server, Redis, MongoDB, EF Core. Messaging &amp; APIs: RabbitMQ, GraphQL, gRPC, REST API. DevOps &amp; cloud: Docker, GitHub Actions, Azure, Linux, Nginx. Testing &amp; quality: xUnit, SonarQube.">
+<title>Tech stack. Primary stack: C#, .NET 10, ASP.NET Core, Roslyn. Data &amp; persistence: PostgreSQL, SQL Server, Redis, MongoDB, EF Core. Messaging &amp; APIs: RabbitMQ, GraphQL, gRPC, REST API. DevOps &amp; cloud: Docker, GitHub Actions, Azure, Linux, Nginx. Testing &amp; quality: xUnit, SonarQube.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<rect x=".5" y=".5" width="879" height="309" rx="20" fill="#0D0D1A" stroke="#2A2A45"/>
+<text x="28" y="44" font-size="15">💜</text>
+<text x="56" y="44" font-size="14.5" font-weight="700">Primary stack</text>
+<g class="up" style="animation-delay:0s">
+<rect x="246" y="23" width="62" height="32" rx="16" fill="#A78BFA" fill-opacity=".13" stroke="#A78BFA" stroke-opacity=".6"/>
+<circle cx="263" cy="39" r="4.5" fill="#A78BFA"/>
+<text x="275" y="43.5" font-size="13.5" font-weight="600">C#</text>
+</g><g class="up" style="animation-delay:0.05s">
+<rect x="318" y="23" width="98" height="32" rx="16" fill="#8B7BFF" fill-opacity=".13" stroke="#8B7BFF" stroke-opacity=".6"/>
+<circle cx="335" cy="39" r="4.5" fill="#8B7BFF"/>
+<text x="347" y="43.5" font-size="13.5" font-weight="600">.NET 10</text>
+</g><g class="up" style="animation-delay:0.09s">
+<rect x="426" y="23" width="138" height="32" rx="16" fill="#8B7BFF" fill-opacity=".13" stroke="#8B7BFF" stroke-opacity=".6"/>
+<circle cx="443" cy="39" r="4.5" fill="#8B7BFF"/>
+<text x="455" y="43.5" font-size="13.5" font-weight="600">ASP.NET Core</text>
+</g><g class="up" style="animation-delay:0.14s">
+<rect x="574" y="23" width="87" height="32" rx="16" fill="#C084FC" fill-opacity=".13" stroke="#C084FC" stroke-opacity=".6"/>
+<circle cx="591" cy="39" r="4.5" fill="#C084FC"/>
+<text x="603" y="43.5" font-size="13.5" font-weight="600">Roslyn</text>
+</g><path d="M24 68H856" stroke="#2A2A45"/>
+<text x="28" y="102" font-size="15">🗄️</text>
+<text x="56" y="102" font-size="14.5" font-weight="700">Data &amp; persistence</text>
+<g class="up" style="animation-delay:0.18s">
+<rect x="246" y="81" width="125" height="32" rx="16" fill="#5B9BF0" fill-opacity=".13" stroke="#5B9BF0" stroke-opacity=".6"/>
+<circle cx="263" cy="97" r="4.5" fill="#5B9BF0"/>
+<text x="275" y="101.5" font-size="13.5" font-weight="600">PostgreSQL</text>
+</g><g class="up" style="animation-delay:0.22s">
+<rect x="381" y="81" width="121" height="32" rx="16" fill="#F26B6B" fill-opacity=".13" stroke="#F26B6B" stroke-opacity=".6"/>
+<circle cx="398" cy="97" r="4.5" fill="#F26B6B"/>
+<text x="410" y="101.5" font-size="13.5" font-weight="600">SQL Server</text>
+</g><g class="up" style="animation-delay:0.27s">
+<rect x="512" y="81" width="80" height="32" rx="16" fill="#FF6B5E" fill-opacity=".13" stroke="#FF6B5E" stroke-opacity=".6"/>
+<circle cx="529" cy="97" r="4.5" fill="#FF6B5E"/>
+<text x="541" y="101.5" font-size="13.5" font-weight="600">Redis</text>
+</g><g class="up" style="animation-delay:0.32s">
+<rect x="602" y="81" width="103" height="32" rx="16" fill="#5BC27A" fill-opacity=".13" stroke="#5BC27A" stroke-opacity=".6"/>
+<circle cx="619" cy="97" r="4.5" fill="#5BC27A"/>
+<text x="631" y="101.5" font-size="13.5" font-weight="600">MongoDB</text>
+</g><g class="up" style="animation-delay:0.36s">
+<rect x="715" y="81" width="98" height="32" rx="16" fill="#A78BFA" fill-opacity=".13" stroke="#A78BFA" stroke-opacity=".6"/>
+<circle cx="732" cy="97" r="4.5" fill="#A78BFA"/>
+<text x="744" y="101.5" font-size="13.5" font-weight="600">EF Core</text>
+</g><path d="M24 126H856" stroke="#2A2A45"/>
+<text x="28" y="160" font-size="15">📨</text>
+<text x="56" y="160" font-size="14.5" font-weight="700">Messaging &amp; APIs</text>
+<g class="up" style="animation-delay:0.41s">
+<rect x="246" y="139" width="108" height="32" rx="16" fill="#FF9447" fill-opacity=".13" stroke="#FF9447" stroke-opacity=".6"/>
+<circle cx="263" cy="155" r="4.5" fill="#FF9447"/>
+<text x="275" y="159.5" font-size="13.5" font-weight="600">RabbitMQ</text>
+</g><g class="up" style="animation-delay:0.45s">
+<rect x="364" y="139" width="101" height="32" rx="16" fill="#F45DB5" fill-opacity=".13" stroke="#F45DB5" stroke-opacity=".6"/>
+<circle cx="381" cy="155" r="4.5" fill="#F45DB5"/>
+<text x="393" y="159.5" font-size="13.5" font-weight="600">GraphQL</text>
+</g><g class="up" style="animation-delay:0.5s">
+<rect x="475" y="139" width="79" height="32" rx="16" fill="#5CC3CF" fill-opacity=".13" stroke="#5CC3CF" stroke-opacity=".6"/>
+<circle cx="492" cy="155" r="4.5" fill="#5CC3CF"/>
+<text x="504" y="159.5" font-size="13.5" font-weight="600">gRPC</text>
+</g><g class="up" style="animation-delay:0.54s">
+<rect x="564" y="139" width="112" height="32" rx="16" fill="#2DD4BF" fill-opacity=".13" stroke="#2DD4BF" stroke-opacity=".6"/>
+<circle cx="581" cy="155" r="4.5" fill="#2DD4BF"/>
+<text x="593" y="159.5" font-size="13.5" font-weight="600">REST API</text>
+</g><path d="M24 184H856" stroke="#2A2A45"/>
+<text x="28" y="218" font-size="15">🐳</text>
+<text x="56" y="218" font-size="14.5" font-weight="700">DevOps &amp; cloud</text>
+<g class="up" style="animation-delay:0.59s">
+<rect x="246" y="197" width="90" height="32" rx="16" fill="#45AEF7" fill-opacity=".13" stroke="#45AEF7" stroke-opacity=".6"/>
+<circle cx="263" cy="213" r="4.5" fill="#45AEF7"/>
+<text x="275" y="217.5" font-size="13.5" font-weight="600">Docker</text>
+</g><g class="up" style="animation-delay:0.63s">
+<rect x="346" y="197" width="143" height="32" rx="16" fill="#6AA8FF" fill-opacity=".13" stroke="#6AA8FF" stroke-opacity=".6"/>
+<circle cx="363" cy="213" r="4.5" fill="#6AA8FF"/>
+<text x="375" y="217.5" font-size="13.5" font-weight="600">GitHub Actions</text>
+</g><g class="up" style="animation-delay:0.68s">
+<rect x="499" y="197" width="83" height="32" rx="16" fill="#3BA5FF" fill-opacity=".13" stroke="#3BA5FF" stroke-opacity=".6"/>
+<circle cx="516" cy="213" r="4.5" fill="#3BA5FF"/>
+<text x="528" y="217.5" font-size="13.5" font-weight="600">Azure</text>
+</g><g class="up" style="animation-delay:0.72s">
+<rect x="592" y="197" width="80" height="32" rx="16" fill="#FCC624" fill-opacity=".13" stroke="#FCC624" stroke-opacity=".6"/>
+<circle cx="609" cy="213" r="4.5" fill="#FCC624"/>
+<text x="621" y="217.5" font-size="13.5" font-weight="600">Linux</text>
+</g><g class="up" style="animation-delay:0.77s">
+<rect x="682" y="197" width="80" height="32" rx="16" fill="#3CCB7F" fill-opacity=".13" stroke="#3CCB7F" stroke-opacity=".6"/>
+<circle cx="699" cy="213" r="4.5" fill="#3CCB7F"/>
+<text x="711" y="217.5" font-size="13.5" font-weight="600">Nginx</text>
+</g><path d="M24 242H856" stroke="#2A2A45"/>
+<text x="28" y="276" font-size="15">🧪</text>
+<text x="56" y="276" font-size="14.5" font-weight="700">Testing &amp; quality</text>
+<g class="up" style="animation-delay:0.81s">
+<rect x="246" y="255" width="80" height="32" rx="16" fill="#A78BFA" fill-opacity=".13" stroke="#A78BFA" stroke-opacity=".6"/>
+<circle cx="263" cy="271" r="4.5" fill="#A78BFA"/>
+<text x="275" y="275.5" font-size="13.5" font-weight="600">xUnit</text>
+</g><g class="up" style="animation-delay:0.86s">
+<rect x="336" y="255" width="114" height="32" rx="16" fill="#6FC1EE" fill-opacity=".13" stroke="#6FC1EE" stroke-opacity=".6"/>
+<circle cx="353" cy="271" r="4.5" fill="#6FC1EE"/>
+<text x="365" y="275.5" font-size="13.5" font-weight="600">SonarQube</text>
+</g>
+</svg>

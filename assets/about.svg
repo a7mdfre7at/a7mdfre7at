@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 375" width="880" height="375" role="img" aria-label="About me, written as C#: name Ahmad Al-Freihat; location Jordan; roles software engineer, solution architect, open source contributor; life husband, father, lifelong learner; mission building robust, scalable systems that make developers’ lives easier.">
+<title>About me, written as C#: name Ahmad Al-Freihat; location Jordan; roles software engineer, solution architect, open source contributor; life husband, father, lifelong learner; mission building robust, scalable systems that make developers’ lives easier.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.code{white-space:pre}
+.caret{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<rect x=".5" y=".5" width="879" height="374" rx="20" fill="#0D0D1A" stroke="#2A2A45"/>
+<path d="M1 44H879" stroke="#2A2A45"/>
+<circle cx="26" cy="22" r="6" fill="#FF5F57"/><circle cx="46" cy="22" r="6" fill="#FEBC2E"/><circle cx="66" cy="22" r="6" fill="#28C840"/>
+<rect x="96" y="8" width="118" height="36" fill="#15152A"/>
+<rect x="96" y="8" width="118" height="2.5" fill="url(#aurora)"/>
+<text x="155" y="31" text-anchor="middle" class="mono" font-size="12.5">Ahmad.cs</text>
+<text x="856" y="27" text-anchor="end" class="mono mute" font-size="12">C# 14 · .NET 10</text>
+<text x="44" y="76" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">1</text>
+<text x="64" y="76" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#6B7299" font-style="italic">// about me: strongly typed, explicit as always</tspan></text><text x="44" y="99" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">2</text>
+<text x="64" y="99" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#2AC3DE">Engineer</tspan><tspan fill="#E0AF68"> ahmad</tspan><tspan fill="#89DDFF"> = </tspan><tspan fill="#BB9AF7">new</tspan><tspan fill="#89DDFF">()</tspan></text><text x="44" y="122" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">3</text>
+<text x="64" y="122" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#89DDFF">{</tspan></text><text x="44" y="145" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">4</text>
+<text x="64" y="145" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#C0CAF5">    Name     </tspan><tspan fill="#89DDFF">= </tspan><tspan fill="#9ECE6A">&quot;Ahmad Al-Freihat&quot;</tspan><tspan fill="#89DDFF">,</tspan></text><text x="44" y="168" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">5</text>
+<text x="64" y="168" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#C0CAF5">    Location </tspan><tspan fill="#89DDFF">= </tspan><tspan fill="#9ECE6A">&quot;Jordan&quot;</tspan><tspan fill="#89DDFF">,</tspan></text><text x="44" y="191" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">6</text>
+<text x="64" y="191" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#C0CAF5">    Roles    </tspan><tspan fill="#89DDFF">= </tspan><tspan fill="#89DDFF">[</tspan><tspan fill="#9ECE6A">&quot;Software Engineer&quot;</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#9ECE6A">&quot;Solution Architect&quot;</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#9ECE6A">&quot;Open Source Contributor&quot;</tspan><tspan fill="#89DDFF">]</tspan><tspan fill="#89DDFF">,</tspan></text><text x="44" y="214" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">7</text>
+<text x="64" y="214" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#C0CAF5">    Life     </tspan><tspan fill="#89DDFF">= </tspan><tspan fill="#89DDFF">[</tspan><tspan fill="#9ECE6A">&quot;Husband&quot;</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#9ECE6A">&quot;Father&quot;</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#9ECE6A">&quot;Lifelong Learner&quot;</tspan><tspan fill="#89DDFF">]</tspan><tspan fill="#89DDFF">,</tspan></text><text x="44" y="237" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">8</text>
+<text x="64" y="237" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#C0CAF5">    Mission  </tspan><tspan fill="#89DDFF">= </tspan><tspan fill="#9ECE6A">&quot;Building robust, scalable systems that make developers' lives easier&quot;</tspan><tspan fill="#89DDFF">,</tspan></text><text x="44" y="260" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">9</text>
+<text x="64" y="260" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#89DDFF">};</tspan></text><text x="44" y="283" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">10</text>
+<text x="64" y="283" class="mono code" font-size="13.5" xml:space="preserve"></text><text x="44" y="306" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">11</text>
+<text x="64" y="306" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#BB9AF7">await</tspan><tspan fill="#E0AF68"> ahmad</tspan><tspan fill="#89DDFF">.</tspan><tspan fill="#7AA2F7">BuildSomethingAmazingAsync</tspan><tspan fill="#89DDFF">(</tspan><tspan fill="#C0CAF5">cancellationToken</tspan><tspan fill="#89DDFF">);</tspan></text>
+<rect x="538.54" y="293" width="8" height="17" rx="1.5" fill="#F472B6" class="caret"/>
+<path d="M1 343H879" stroke="#2A2A45"/>
+<circle cx="26" cy="359" r="4" fill="#34D399"/>
+<text x="38" y="363.5" class="mono soft" font-size="11.5">0 errors · 0 warnings</text>
+<text x="856" y="363.5" text-anchor="end" class="mono mute" font-size="11.5">master · UTF-8 · Ln 11</text>
+</svg>

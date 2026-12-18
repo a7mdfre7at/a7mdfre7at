@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 182" width="442" height="182" role="img" aria-label="Masterly.BusinessRules: A clean, composable business rule engine: sync and async rules, rule groups and explain trees. 6 packages, 3.0K downloads, v3.0.1.">
+<title>Masterly.BusinessRules: A clean, composable business rule engine: sync and async rules, rule groups and explain trees. 6 packages, 3.0K downloads, v3.0.1.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient><clipPath id="card"><rect width="432" height="172" rx="18"/></clipPath>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59E0B"/><stop offset="1" stop-color="#EF4444"/></linearGradient></defs>
+<g transform="translate(5 5)"><g clip-path="url(#card)">
+<rect width="432" height="172" fill="#0D0D1A"/>
+<circle cx="412" cy="-10" r="96" fill="#EF4444" opacity=".3" filter="url(#soft)"/>
+<circle cx="442" cy="172" r="70" fill="#F59E0B" opacity=".16" filter="url(#soft)"/>
+</g>
+<rect x=".5" y=".5" width="431" height="171" rx="18" fill="none" stroke="#2A2A45"/>
+<rect x="20" y="20" width="46" height="46" rx="13" fill="url(#tile)"/>
+<text x="43" y="48" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#fff">if</text>
+<text x="80" y="38" font-size="11.5" font-weight="600" letter-spacing=".08em" class="mute">MASTERLY</text>
+<text x="80" y="60" font-size="18.5" font-weight="700">BusinessRules</text>
+<path d="M398 36l12 -12m-9 0h9v9" fill="none" stroke="#8E93B5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="94" font-size="13" class="soft">A clean, composable business rule engine: sync and async</text><text x="20" y="113" font-size="13" class="soft">rules, rule groups and explain trees.</text>
+<rect x="20" y="130" width="87" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/>
+<text x="63.5" y="146.5" text-anchor="middle" font-size="12" font-weight="600" class="soft">6 packages</text><rect x="115" y="130" width="114" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/>
+<text x="172" y="146.5" text-anchor="middle" font-size="12" font-weight="600" class="soft">3.0K downloads</text><rect x="237" y="130" width="60" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/>
+<text x="267" y="146.5" text-anchor="middle" font-size="12" font-weight="600" class="soft">v3.0.1</text></g>
+</svg>

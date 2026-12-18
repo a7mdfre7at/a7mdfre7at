@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" role="img" aria-label="Fun fact: When I play sniper games, I keep myself silent so the enemy soldiers can't hear me. 🎮🤫">
+<title>Fun fact: When I play sniper games, I keep myself silent so the enemy soldiers can't hear me. 🎮🤫</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.blob{animation:drift 16s ease-in-out infinite alternate}
+.b1{animation-duration:21s;animation-direction:alternate-reverse}.b2{animation-duration:26s}.b3{animation-duration:19s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translate(-26px,-14px)}to{transform:translate(34px,22px)}}
+.wave{animation:wave 9s linear infinite}
+.wave.slow{animation-duration:14s;animation-direction:reverse}
+@keyframes wave{to{transform:translateX(220px)}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient><clipPath id="card"><rect width="880" height="200" rx="24"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="62"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#fff" fill-opacity=".07"/></pattern>
+<linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#0D0D1A" stop-opacity=".82"/><stop offset=".7" stop-color="#0D0D1A" stop-opacity=".15"/></linearGradient></defs>
+<g clip-path="url(#card)">
+<rect width="880" height="200" fill="#0D0D1A"/>
+<g filter="url(#blur)"><circle cx="140" cy="180" r="170" fill="#4F46E5" opacity="0.55" class="blob b0"/><circle cx="740" cy="0" r="170" fill="#DB2777" opacity="0.4" class="blob b1"/><circle cx="460" cy="230" r="150" fill="#7C3AED" opacity="0.5" class="blob b2"/><circle cx="880" cy="200" r="120" fill="#0891B2" opacity="0.35" class="blob b3"/></g>
+<rect width="880" height="200" fill="url(#dots)"/>
+<rect width="880" height="200" fill="url(#shade)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="199" rx="24" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<g clip-path="url(#card)">
+<path d="M-220 168q55 -16 110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0V200H-220Z" fill="#C084FC" fill-opacity=".22" class="wave"/>
+<path d="M-220 180q55 -12 110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0V200H-220Z" fill="#F472B6" fill-opacity=".2" class="wave slow"/>
+</g>
+<g class="up">
+<text x="440" y="52" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing=".18em" fill="#FBBF24">⚡ FUN FACT</text>
+<text x="440" y="92" text-anchor="middle" font-size="19" font-weight="600">When I play sniper games, I keep myself silent</text>
+<text x="440" y="120" text-anchor="middle" font-size="19" font-weight="600">so the enemy soldiers can't hear me. 🎮🤫</text>
+</g>
+</svg>

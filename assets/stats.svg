@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img" aria-label="GitHub and NuGet numbers: 1,367 contributions, last 12 months; 52 packages on NuGet; 22.7K NuGet downloads; 43 stars across 19 repositories. Languages: C# 90.1%, JavaScript 4.5%, CSS 2.6%, HTML 2.2%, Other 0.6%.">
+<title>GitHub and NuGet numbers: 1,367 contributions, last 12 months; 52 packages on NuGet; 22.7K NuGet downloads; 43 stars across 19 repositories. Languages: C# 90.1%, JavaScript 4.5%, CSS 2.6%, HTML 2.2%, Other 0.6%.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#EDEDF7}
+.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.soft{fill:#C3C7E3}.mute{fill:#8E93B5}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<rect x=".5" y=".5" width="879" height="213" rx="20" fill="#0D0D1A" stroke="#2A2A45"/>
+<g class="up" style="animation-delay:0s">
+<rect x="24" y="24" width="196" height="92" rx="14" fill="#15152A" stroke="#2A2A45"/>
+<text x="42" y="68" font-size="32" font-weight="800" fill="url(#aurora)">1,367</text>
+<text x="42" y="96" font-size="12" class="mute">contributions, last 12 months</text>
+</g><g class="up" style="animation-delay:0.1s">
+<rect x="236" y="24" width="196" height="92" rx="14" fill="#15152A" stroke="#2A2A45"/>
+<text x="254" y="68" font-size="32" font-weight="800" fill="url(#aurora)">52</text>
+<text x="254" y="96" font-size="12" class="mute">packages on NuGet</text>
+</g><g class="up" style="animation-delay:0.2s">
+<rect x="448" y="24" width="196" height="92" rx="14" fill="#15152A" stroke="#2A2A45"/>
+<text x="466" y="68" font-size="32" font-weight="800" fill="url(#aurora)">22.7K</text>
+<text x="466" y="96" font-size="12" class="mute">NuGet downloads</text>
+</g><g class="up" style="animation-delay:0.3s">
+<rect x="660" y="24" width="196" height="92" rx="14" fill="#15152A" stroke="#2A2A45"/>
+<text x="678" y="68" font-size="32" font-weight="800" fill="url(#aurora)">43</text>
+<text x="678" y="96" font-size="12" class="mute">stars across 19 repositories</text>
+</g>
+<g class="up" style="animation-delay:.45s">
+<clipPath id="bar"><rect x="24" y="142" width="832" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="24" y="142" width="832" height="10" fill="#15152A"/><rect x="24" y="142" width="749.63" height="10" fill="#7355dd"/><rect x="773.63" y="142" width="37.44" height="10" fill="#f1e05a"/><rect x="811.07" y="142" width="21.63" height="10" fill="#663399"/><rect x="832.7" y="142" width="18.3" height="10" fill="#e34c26"/><rect x="851.01" y="142" width="4.99" height="10" fill="#5B6083"/></g>
+<circle cx="29" cy="178" r="5" fill="#7355dd"/>
+<text x="40" y="182.5" font-size="12.5" class="soft">C# 90.1%</text><circle cx="128" cy="178" r="5" fill="#f1e05a"/>
+<text x="139" y="182.5" font-size="12.5" class="soft">JavaScript 4.5%</text><circle cx="270" cy="178" r="5" fill="#663399"/>
+<text x="281" y="182.5" font-size="12.5" class="soft">CSS 2.6%</text><circle cx="369" cy="178" r="5" fill="#e34c26"/>
+<text x="380" y="182.5" font-size="12.5" class="soft">HTML 2.2%</text><circle cx="478" cy="178" r="5" fill="#5B6083"/>
+<text x="489" y="182.5" font-size="12.5" class="soft">Other 0.6%</text>
+<text x="856" y="182.5" text-anchor="end" font-size="12" class="mute">languages across public repositories</text>
+</g>
+</svg>
