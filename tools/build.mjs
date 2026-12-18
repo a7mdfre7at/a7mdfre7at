@@ -44,7 +44,7 @@ const FOCUS = [
 ];
 
 const STACK = [
-  { icon: '💜', title: 'Primary stack', items: [['C#', '#A78BFA'], ['.NET 10', '#8B7BFF'], ['ASP.NET Core', '#8B7BFF'], ['Roslyn', '#C084FC']] },
+  { icon: '💜', title: 'Primary stack', items: [['C# 15', '#A78BFA'], ['.NET 11', '#8B7BFF'], ['ASP.NET Core', '#8B7BFF'], ['Roslyn', '#C084FC']] },
   { icon: '🗄️', title: 'Data & persistence', items: [['PostgreSQL', '#5B9BF0'], ['SQL Server', '#F26B6B'], ['Redis', '#FF6B5E'], ['MongoDB', '#5BC27A'], ['EF Core', '#A78BFA']] },
   { icon: '📨', title: 'Messaging & APIs', items: [['RabbitMQ', '#FF9447'], ['GraphQL', '#F45DB5'], ['gRPC', '#5CC3CF'], ['REST API', '#2DD4BF']] },
   { icon: '🐳', title: 'DevOps & cloud', items: [['Docker', '#45AEF7'], ['GitHub Actions', '#6AA8FF'], ['Azure', '#3BA5FF'], ['Linux', '#FCC624'], ['Nginx', '#3CCB7F']] },
@@ -241,7 +241,7 @@ function hero(nuget) {
 <text x="58" y="222" class="mono" font-size="17" font-weight="700" fill="${C.pink}">&gt;</text>
 ${typedLine(80, 222)}
 </g>
-<g class="up" style="animation-delay:.48s">${glassPills(['📍 Jordan', '💜 C# · .NET 10', `📦 ${nuget.packages.length} NuGet packages`, `⬇️ ${compact(downloads)} downloads`], 56, 256)}</g>
+<g class="up" style="animation-delay:.48s">${glassPills(['📍 Jordan', '💜 C# 15 · .NET 11', `📦 ${nuget.packages.length} NuGet packages`, `⬇️ ${compact(downloads)} downloads`], 56, 256)}</g>
 <g class="up" style="animation-delay:.3s">${orbit(752, 146)}</g>`;
 
   const defs = `${field.defs}
@@ -302,7 +302,7 @@ function aboutCard() {
 <rect x="96" y="8" width="118" height="36" fill="${C.panel}"/>
 <rect x="96" y="8" width="118" height="2.5" fill="url(#aurora)"/>
 <text x="155" y="31" text-anchor="middle" class="mono" font-size="12.5">Ahmad.cs</text>
-<text x="${W - 24}" y="27" text-anchor="end" class="mono mute" font-size="12">C# 14 · .NET 10</text>
+<text x="${W - 24}" y="27" text-anchor="end" class="mono mute" font-size="12">C# 15 · .NET 11</text>
 ${rows.join('')}
 <rect x="${n(64 + lastLine * 8.13 + 3)}" y="${caretY - 13}" width="8" height="17" rx="1.5" fill="${C.pink}" class="caret"/>
 <path d="M1 ${barY}H${W - 1}" stroke="${C.line}"/>

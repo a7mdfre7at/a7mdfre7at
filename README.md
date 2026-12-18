@@ -25,7 +25,7 @@
 
 ## ⚡ Tech Universe
 
-<img src="assets/stack.svg" width="100%" alt="Primary stack: C#, .NET 10, ASP.NET Core, Roslyn. Data and persistence: PostgreSQL, SQL Server, Redis, MongoDB, EF Core. Messaging and APIs: RabbitMQ, GraphQL, gRPC, REST API. DevOps and cloud: Docker, GitHub Actions, Azure, Linux, Nginx. Testing and quality: xUnit, SonarQube.">
+<img src="assets/stack.svg" width="100%" alt="Primary stack: C# 15, .NET 11, ASP.NET Core, Roslyn. Data and persistence: PostgreSQL, SQL Server, Redis, MongoDB, EF Core. Messaging and APIs: RabbitMQ, GraphQL, gRPC, REST API. DevOps and cloud: Docker, GitHub Actions, Azure, Linux, Nginx. Testing and quality: xUnit, SonarQube.">
 
 ## 📦 Open Source Projects — Masterly Suite
 

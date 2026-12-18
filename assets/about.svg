@@ -17,7 +17,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvet
 <rect x="96" y="8" width="118" height="36" fill="#15152A"/>
 <rect x="96" y="8" width="118" height="2.5" fill="url(#aurora)"/>
 <text x="155" y="31" text-anchor="middle" class="mono" font-size="12.5">Ahmad.cs</text>
-<text x="856" y="27" text-anchor="end" class="mono mute" font-size="12">C# 14 · .NET 10</text>
+<text x="856" y="27" text-anchor="end" class="mono mute" font-size="12">C# 15 · .NET 11</text>
 <text x="44" y="76" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">1</text>
 <text x="64" y="76" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#6B7299" font-style="italic">// about me: strongly typed, explicit as always</tspan></text><text x="44" y="99" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">2</text>
 <text x="64" y="99" class="mono code" font-size="13.5" xml:space="preserve"><tspan fill="#2AC3DE">Engineer</tspan><tspan fill="#E0AF68"> ahmad</tspan><tspan fill="#89DDFF"> = </tspan><tspan fill="#BB9AF7">new</tspan><tspan fill="#89DDFF">()</tspan></text><text x="44" y="122" text-anchor="end" class="mono" font-size="12" fill="#4A4F73">3</text>
